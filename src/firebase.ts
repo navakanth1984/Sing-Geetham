@@ -3,7 +3,7 @@ import { getAuth, GoogleAuthProvider, signInWithPopup, signOut } from "firebase/
 import { getFirestore } from "firebase/firestore";
 
 let firebaseConfig = {
-  apiKey: "AIzaSyByF7zb9jen-WXE0nDUIcKCG2Pe9oHv8No",
+  apiKey: (import.meta as any).env.VITE_FIREBASE_API_KEY || "missing-api-key",
   authDomain: "gen-lang-client-0971332173.firebaseapp.com",
   projectId: "gen-lang-client-0971332173",
   storageBucket: "gen-lang-client-0971332173.firebasestorage.app",
